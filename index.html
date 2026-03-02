@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TakarmányBox | Demo Day Jelentkezés</title>
+    <style>
+        :root {
+            --primary-green: #2e7d32;
+            --accent-orange: #fb8c00;
+            --dark-gray: #333;
+            --light-bg: #f9f9f9;
+        }
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; background-color: var(--light-bg); color: var(--dark-gray); line-height: 1.6; }
+        /* Navigáció */
+        nav { background: white; padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 100; }
+        .logo { font-weight: bold; font-size: 24px; color: var(--primary-green); }
+        /* Hero szekció */
+        .hero { background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=1350&q=80'); 
+                height: 60vh; background-size: cover; background-position: center; display: flex; flex-direction: column; justify-content: center; align-items: center; color: white; text-align: center; padding: 20px; }
+        .hero h1 { font-size: 3rem; margin-bottom: 10px; }
+        /* Demo Day Regisztráció Form */
+        .registration-container { max-width: 600px; margin: -50px auto 50px; background: white; padding: 40px; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+        .registration-container h2 { color: var(--primary-green); text-align: center; }
+        .form-group { margin-bottom: 20px; }
+        label { display: block; margin-bottom: 5px; font-weight: bold; }
+        input, select { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 5px; box-sizing: border-box; }
+        .submit-btn { background: var(--accent-orange); color: white; border: none; width: 100%; padding: 15px; font-size: 18px; font-weight: bold; border-radius: 5px; cursor: pointer; transition: 0.3s; }
+        .submit-btn:hover { background: #e67e00; transform: translateY(-2px); }
+        /* Értékajánlat */
+        .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; padding: 50px 10%; background: white; }
+        .feature-box { text-align: center; padding: 20px; border-bottom: 4px solid var(--primary-green); }
+        footer { background: var(--dark-gray); color: white; text-align: center; padding: 20px; font-size: 14px; }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">TAKARMÁNYBOX</div>
+    <div><a href="#register" style="text-decoration:none; color:var(--primary-green); font-weight:bold;">Jelentkezés</a></div>
+</nav>
+
+<section class="hero">
+    <h1>Lássa a jövőt saját szemével!</h1>
+    <p>Nézze meg működés közben konténerfarmunkat a következő Demo Day-en.</p>
+</section>
+
+<div class="registration-container" id="register">
+    <h2>Demo Day Regisztráció</h2>
+    <p style="text-align:center; font-size: 14px;">Válassza ki a legközelebbi helyszínt és időpontot!</p>
+    <form action="#">
+        <div class="form-group">
+            <label>Név / Gazdaság neve</label>
+            <input type="text" placeholder="Pl: Kovács és Társa Kft." required>
+        </div>
+        <div class="form-group">
+            <label>E-mail cím</label>
+            <input type="email" placeholder="pelda@email.hu" required>
+        </div>
+        <div class="form-group">
+            <label>Helyszín választása</label>
+            <select required>
+                <option value="">-- Válasszon helyszínt --</option>
+                <option value="debrecen">Debrecen (Mintagazdaság A) - 2026. Április 12.</option>
+                <option value="mezofalva">Mezőfalva (NAK Napok alatt) - 2026. Május 22.</option>
+                <option value="vasarhely">Hódmezővásárhely - 2026. Június 05.</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label>Állatállomány típusa</label>
+            <select>
+                <option value="szarvasmarha">Szarvasmarha</option>
+                <option value="juh">Juh / Kecske</option>
+                <option value="egyeb">Egyéb</option>
+            </select>
+        </div>
+        <button type="submit" class="submit-btn">REGISZTRÁLOK A BEMUTATÓRA</button>
+    </form>
+</div>
+
+<section class="features">
+    <div class="feature-box">
+        <h3>Szoftver-demó</h3>
+        <p>Próbálja ki élőben a távvezérlést és az automatikus öntözési beállításokat.</p>
+    </div>
+    <div class="feature-box">
+        <h3>Hozam-ellenőrzés</h3>
+        <p>Mérje le saját kezével a napi 1,2 tonna friss zöldtakarmány minőségét.</p>
+    </div>
+    <div class="feature-box">
+        <h3>HACCP & Higiénia</h3>
+        <p>Nézze meg, hogyan garantáljuk a penészmentes környezetet technológiánkkal.</p>
+    </div>
+</section>
+
+<footer>
+    &copy; 2026 TakarmányBox Startup - Az aszálybiztos megoldás.
+</footer>
+
+</body>
+</html>
